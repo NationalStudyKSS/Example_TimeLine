@@ -1,0 +1,11 @@
+{
+    "asset": "cba70c8050b5c3c4c8d7e285f6d66775",
+    "fileName": "0198d0ad-3df9-7609-a2c9-7f5acdbb9125_Preview.png",
+    "prompt": "Red material",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 57346237,
+    "w3CTraceId": "a2fab0ad2c7be78ac75cf6a6aac8e4fb",
+    "refinementMode": "Generation"
+}

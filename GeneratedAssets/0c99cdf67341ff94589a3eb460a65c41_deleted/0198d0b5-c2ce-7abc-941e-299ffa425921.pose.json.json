@@ -1,0 +1,11 @@
+{
+    "asset": "0c99cdf67341ff94589a3eb460a65c41",
+    "fileName": "0198d0b5-c2ce-7abc-941e-299ffa425921.pose.json",
+    "prompt": "Each box moves to the position of the next box in a clockwise direction.",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 1809831022,
+    "w3CTraceId": "d8bc93ebe4c51f5691705f612d8ce5b2",
+    "isTrimmed": false
+}
