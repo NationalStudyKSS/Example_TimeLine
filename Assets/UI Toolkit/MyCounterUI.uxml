@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MyCounterStyle.uss?fileID=7433441132597879392&amp;guid=5d06f8774708020409a8adf500f3d838&amp;type=3#MyCounterStyle" />
+    <ui:Label text="Count : " name="countLabel" class="my-label" style="align-items: auto; align-self: center; justify-content: flex-start; align-content: auto; -unity-text-align: middle-center; width: 100%; height: 85px; font-size: 85px; top: 25%;" />
+    <ui:Button text="Click Me!" name="clickButton" class="my-button" style="top: 50%; width: 50%; height: 75px; align-content: center; align-self: center; font-size: 35px; -unity-font-style: bold;" />
+</ui:UXML>

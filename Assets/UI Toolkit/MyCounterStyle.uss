@@ -1,0 +1,12 @@
+.my-button {
+    background-color: #4CAF50; /* ³ì»ö */
+    color: white; /*Èò±Û¾¾*/
+    border-radius: 15px;
+    font-size: 35px;
+}
+
+.my-label {
+    font-size: 85px;
+    color: red;
+    margin-bottom: 20px;
+}
